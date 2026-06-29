@@ -1,0 +1,44 @@
+canonical_identifier: bkk:krp/KR3j0110/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3j0110/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 紫微雜說
+  date: '2015-08-24 23:23:35.276707'
+  source:
+    repository: kanripo
+    path: KR3j0110
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3j0110_000-WYG.yaml, hash: 'sha256:d1b486c6fa26a2f99edc6f3641563cb3fa21a6647f7c892aa1eff1c4172e0d65'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3j0110_000-WYG.markers.yaml, hash: 'sha256:635030000831c03d95cac1382bc2a428cacc1e53ef9e27aa45bf410efdd36b93'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3j0110_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 442
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3j0110_WYG_000-3a
+    span:
+    - body
+    - 442
+    - 16605
+  label: 紫微雜説
+  type: section
+  level: 1
+hash: sha256:aa9b40cf0e9630d15639ef03d3288265b0a186a71eda6058b0ffd5cc6c4c5559
