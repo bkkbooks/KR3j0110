@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3j0110/v1
 canonical_location: https://kanripo.org/bkk/KR3j0110/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 紫微雜說
   date: '2015-08-24 23:23:35.276707'
@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3j0110_000.yaml, hash: 'sha256:cf67b78f16a6fde9ace94fec80813dfedbdd08baabe07563cf2feda5698a42d8'}
+  - {seq: 0, filename: KR3j0110_000.yaml, hash: 'sha256:46b26be30867f4745b2ad2f765fffde736d4bbf8d0269be22eb0189deddeea86'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3j0110_000.markers.yaml, hash: 'sha256:05ac57bd8700f8b9a56476400472374b0cffb3946329a4694e7943f1abec0c49'}
+  - {seq: 0, role: markers, filename: assets/KR3j0110_000.markers.yaml, hash: 'sha256:8ce3f7fed8d58a9426ece11f3742df5dbd2083fe03a6fd0240cfaf39627af6a1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,4 +44,7 @@ table_of_contents:
   label: 紫微雜説
   type: section
   level: 1
-hash: sha256:81cf14525968626f445fd5f4f0e389d57a55e3cb63a72d92b54dd412e60df9b6
+hash: sha256:58d2a5988c8b4ba3941e99c80dd7c701d5257fab31ccf169ef19328ed6c18a7a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
