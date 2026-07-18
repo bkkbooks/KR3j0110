@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3j0110_000-WYG.yaml, hash: 'sha256:d1b486c6fa26a2f99edc6f3641563cb3fa21a6647f7c892aa1eff1c4172e0d65'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3j0110_000-WYG.markers.yaml, hash: 'sha256:635030000831c03d95cac1382bc2a428cacc1e53ef9e27aa45bf410efdd36b93'}
+  - {seq: 0, role: markers, filename: assets/KR3j0110_000-WYG.markers.yaml, hash: 'sha256:cb0ef873618dd115e987c1d55339cba2a1788c3bd04b739e853665fa49705460'}
 table_of_contents:
 - ref:
     seq: 0
@@ -41,4 +41,4 @@ table_of_contents:
   label: 紫微雜説
   type: section
   level: 1
-hash: sha256:aa9b40cf0e9630d15639ef03d3288265b0a186a71eda6058b0ffd5cc6c4c5559
+hash: sha256:3ca38ec0857eb1f7472155c33c6d990a963961ef82c345f7423d1efc0cb904b3
